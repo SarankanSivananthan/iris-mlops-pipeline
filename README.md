@@ -68,7 +68,6 @@ requirements-dev.txt        # + MLflow and pytest, for training and testing
 Dockerfile                  # container image for the API
 docker-compose.yaml         # API + Prometheus + Grafana, for local dev
 prometheus/prometheus.yaml  # Prometheus scrape config
-grafana-provisioning/       # Grafana provisioning (datasources/dashboards)
 .github/workflows/deploy.yaml  # test → lint → build → push to ACR → deploy → autoscaling
 test_charge.js              # k6 load test
 test_charge.py              # Locust load test
