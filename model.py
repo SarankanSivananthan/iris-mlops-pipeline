@@ -73,6 +73,7 @@ def train_and_track(n_neighbors=5, test_size=0.2, random_state=25, model_path=MO
             artifact_path="model",
             signature=infer_signature(X_train, pipeline.predict(X_train)),
             input_example=X_train[:3],
+            serialization_format="cloudpickle",
         )
 
         joblib.dump(pipeline, model_path)
